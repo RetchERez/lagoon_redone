@@ -12,6 +12,10 @@ Clean ROM CRC32: D2554270
 
 Patched ROM CRC32: 37B8CEAA
 
+<p align="center">
+<img src="images/screenshot-1.png" alt="Lagoon Redone" width="70%">
+</p>
+
 ## About
 
 Lagoon Redone makes the original adventure more comfortable to play with
